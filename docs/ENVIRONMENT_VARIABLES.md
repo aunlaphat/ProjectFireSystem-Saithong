@@ -112,7 +112,7 @@ openssl rand -base64 32
 ```bash
 GOOGLE_SHEET_ID=1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms
 
-GOOGLE_SERVICE_ACCOUNT_EMAIL=firesafety-sheets@firesafety-website.iam.gserviceaccount.com
+GOOGLE_SERVICE_ACCOUNT_EMAIL=your-service-account@your-google-cloud-project-id.iam.gserviceaccount.com
 
 GOOGLE_PRIVATE_KEY=-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQC7...\n-----END PRIVATE KEY-----\n
 

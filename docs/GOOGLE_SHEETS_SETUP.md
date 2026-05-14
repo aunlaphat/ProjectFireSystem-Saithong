@@ -105,10 +105,10 @@ Spreadsheet ID: 1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms
 ```json
 {
   "type": "service_account",
-  "project_id": "firesafety-website",
+  "project_id": "your-google-cloud-project-id",
   "private_key_id": "abc123...",
   "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvg...\n-----END PRIVATE KEY-----\n",
-  "client_email": "firesafety-sheets@firesafety-website.iam.gserviceaccount.com",
+  "client_email": "your-service-account@your-google-cloud-project-id.iam.gserviceaccount.com",
   "client_id": "123456789",
   ...
 }
@@ -126,7 +126,7 @@ Spreadsheet ID: 1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms
 1. เปิด Google Sheet ที่สร้างไว้
 2. คลิกปุ่ม **Share** (มุมขวาบน)
 3. ในช่อง "Add people and groups" ใส่ **client_email** ที่คัดลอกไว้
-   - ตัวอย่าง: `firesafety-sheets@firesafety-website.iam.gserviceaccount.com`
+   - ตัวอย่าง: `your-service-account@your-google-cloud-project-id.iam.gserviceaccount.com`
 4. เลือก **Editor** (ให้สิทธิ์แก้ไข)
 5. ติ๊กออก "Notify people"
 6. คลิก **Share**
@@ -153,7 +153,7 @@ Spreadsheet ID: 1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms
 ```
 GOOGLE_SHEET_ID=1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms
 
-GOOGLE_SERVICE_ACCOUNT_EMAIL=firesafety-sheets@firesafety-website.iam.gserviceaccount.com
+GOOGLE_SERVICE_ACCOUNT_EMAIL=your-service-account@your-google-cloud-project-id.iam.gserviceaccount.com
 
 GOOGLE_PRIVATE_KEY=-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0B...\n-----END PRIVATE KEY-----\n
 
